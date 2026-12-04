@@ -1,0 +1,5 @@
+config.bat
+*.gguf
+*.zip
+downloads/
+*.log
